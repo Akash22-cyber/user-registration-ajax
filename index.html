@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>User Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+<div class="card">
+
+<h2>User Registration</h2>
+
+<form id="regForm">
+
+<div class="input-group">
+<input type="text" id="name" required>
+<label>Name</label>
+</div>
+
+<div class="input-group password-group">
+<input type="password" id="password" required>
+<label>Password</label>
+<span id="togglePassword">👁</span>
+</div>
+
+<div class="input-group">
+<input type="email" id="email" required>
+<label>Email</label>
+</div>
+
+<button type="submit">Register</button>
+
+</form>
+
+<a class="link" href="list.html">View Registered Users</a>
+
+</div>
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
